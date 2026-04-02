@@ -1,0 +1,25 @@
+{
+  "name": "beer-mate",
+  "version": "0.1.0",
+  "description": "Find the cheapest pint in town, rate pubs and pints, and keep prices current.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext .js",
+    "format": "prettier --write src/**/*.{js,css,html}"
+  },
+  "keywords": ["beer", "pubs", "price-comparison", "ratings", "community"],
+  "author": "Beer Mate Contributors",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.2.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.2.5"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4"
+  }
+}
